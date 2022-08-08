@@ -1,0 +1,6 @@
+- In the Google Calendar interface, locate the "Configuration" area on the top right.
+- Now in the Google Calendar Settings interface, locate "My Calendars" on the left side.
+- Hover over the calendar you need and click the downward arrow.
+- A menu will appear. Click "Calendar settings".
+- In the "Calendar Integration" section of the screen, you will see a label "Calendar ID".
+- It will look something like your personal mail account (<name>@<domain>)
